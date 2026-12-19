@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Dữ liệu chạy cục bộ (profile, cache build)
+profiles.json
+cache/
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
